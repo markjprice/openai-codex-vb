@@ -43,7 +43,7 @@ My author page on Goodreads: https://www.goodreads.com/author/show/14224500.Mark
 
 ## Book 1 Getting Started with OpenAI Codex ([sample files](/files/book1/))
 - Chapter 1.1	Understand what Codex does
-- Chapter 1.2	Choose the right first product
+- Chapter 1.2	Choose the right first product to build
 - Chapter 1.3	Set up Codex and a safe workspace
 - Chapter 1.4	Understand the parts of an application
 - Chapter 1.5	Turn an idea into a product brief
@@ -66,7 +66,16 @@ My author page on Goodreads: https://www.goodreads.com/author/show/14224500.Mark
 - Chapter 2.10	Publish the website
 
 ## Book 3  ([sample files](/files/book3/))
-- Chapter 
+- Chapter 3.1	Plan a cross-platform mobile puzzle game
+- Chapter 3.2	Create and run the mobile project
+- Chapter 3.3	Build the puzzle hub from reusable components
+- Chapter 3.4	Build noughts and crosses
+- Chapter 3.5	Build the sliding number puzzle
+- Chapter 3.6	Build the word wheel
+- Chapter 3.7	Save progress, statistics, and settings
+- Chapter 3.8	Add haptics, sound, and a daily reminder
+- Chapter 3.9	Test on real devices and share a beta
+- Chapter 3.10	Prepare the game for store submission
 
 ## Epilogue
 
