@@ -1,11 +1,6 @@
 > **A free bonus online-only guide for *OpenAI Codex Visual Bible*, not included in the print edition**
 
-> **[FIGURE PLACEHOLDER: Hero image]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Hero.png`
-> **Alt text:** Beyond Codex: five coding assistants arranged around a laptop
-> **Purpose:** Title image for the bonus guide.
-> **Image prompt:** A clean, friendly flat-style illustration for a beginner's book. In the center, a laptop showing a simple website being built. Around it, five distinct but unbranded terminal-and-chat windows, each with a small icon (a blue hexagon, an orange spark, a rainbow prism, a wind-swept flame, a whale). A soft pastel background. No real logos, no readable text except the title "Beyond Codex". Wide landscape format, 16:9.
-<!-- ![Beyond Codex](Bonus-Chapter-Beyond-Codex-Hero.png) -->
+![Beyond Codex](Bonus-Chapter-Beyond-Codex-Hero.png)
 
 - [Introduction](#introduction)
 - [Chapter 1: Comparing Codex to Claude Code](#chapter-1-comparing-codex-to-claude-code)
@@ -67,12 +62,7 @@ Anthropic built Claude Code first for professional software developers, and it h
 
 For the websites, games, and small tools in this book, both are capable. The main differences are habits and ecosystem, not whether one can do the job.
 
-> **[FIGURE PLACEHOLDER: Codex versus Claude Code]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Compare.png`
-> **Alt text:** Codex compared to Claude Code across two axes: ecosystem and strengths
-> **Purpose:** One conceptual picture showing that the two tools do the same job but sit in different ecosystems.
-> **Image prompt:** A simple flat infographic for beginners. Two large panels side by side. Left panel labeled "Codex" with a ChatGPT-style chat bubble and a laptop; right panel labeled "Claude Code" with a terminal window and a laptop. Between them, a large shared area labeled "Both can: read files, edit code, run tests, explain changes". Below each panel, two short captions: "Best if you already use ChatGPT" and "Best if you prefer working in a terminal". No real logos. Clean pastel palette, large readable text, landscape 16:9.
-<!-- ![Codex compared to Claude Code across two axes: ecosystem and strengths](Bonus-Chapter-Beyond-Codex-Compare.png) -->
+![Codex compared to Claude Code across two axes: ecosystem and strengths](Bonus-Chapter-Beyond-Codex-Compare.png)
 
 ## Same idea, different name
 
@@ -136,12 +126,7 @@ Google's coding tools are worth a second look once you outgrow your Codex usage 
 
 In 2026, Google replaced its earlier command-line tool, Gemini CLI, with **Antigravity**, a larger platform for working with coding agents. Antigravity comes as a desktop app and as a command-line tool, and both share the same underlying agent. Its headline idea is running several agents in the background at once, so a long task such as a big cleanup or a round of research doesn't tie up your session. It works with Google's Gemini models, which can read very large amounts of code and documents in one go.
 
-> **[FIGURE PLACEHOLDER: Google Antigravity]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Antigravity.png`
-> **Alt text:** Google Antigravity as a backup coding assistant, running several agents in the background
-> **Purpose:** Show the "several agents at once" idea in a way beginners can grasp.
-> **Image prompt:** A flat, friendly illustration. One person at a laptop in the center. Three small, simple robot-like helper icons floating around the laptop, each holding a different small task card ("Fix a bug", "Write tests", "Check the design"), connected by thin lines to one shared project folder icon. A rainbow-colored prism shape in the top corner to hint at Google without using a logo. Pastel palette, no readable brand names, landscape 16:9.
-<!-- ![Google Antigravity as a backup coding assistant](Bonus-Chapter-Beyond-Codex-Antigravity.png) -->
+![Google Antigravity as a backup coding assistant](Bonus-Chapter-Beyond-Codex-Antigravity.png)
 
 > **Watch out:** Many online tutorials still teach Gemini CLI. For individual users, Gemini CLI stopped working on 18 June 2026, and Antigravity does not match it feature for feature. If a guide tells you to install Gemini CLI, check its date first. This is a good example of why this book teaches skills that outlast any one tool.
 
@@ -182,12 +167,7 @@ If you work with clients or colleagues in Europe, or you simply prefer open-sour
 
 Mistral is headquartered in Paris. Its coding agent runs in the terminal and is powered by Mistral's **Devstral** family of coding models. Mistral releases several of its models as open weights, meaning any organization with the right technical skill can download and run them on its own hardware instead of sending code to Mistral's servers at all. The Vibe CLI is also open source, which means anyone can read exactly how it works.
 
-> **[FIGURE PLACEHOLDER: Mistral Vibe]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Mistral.png`
-> **Alt text:** Mistral Vibe as an EU-based, open-source coding assistant
-> **Purpose:** Show the "open source and European" idea.
-> **Image prompt:** A flat, friendly illustration. A laptop with a terminal window, and next to it a transparent glass box containing the same code and gears to suggest "open and inspectable". In the background, a simple outline map of Europe with a small pin on Paris and a ring of twelve small stars. A warm orange-and-sunset color palette. No real logos, no readable brand text. Landscape 16:9.
-<!-- ![Mistral Vibe as an EU-based, open-source coding assistant](Bonus-Chapter-Beyond-Codex-Mistral.png) -->
+![Mistral Vibe as an EU-based, open-source coding assistant](Bonus-Chapter-Beyond-Codex-Mistral.png)
 
 ## Weighing it against Codex and Claude Code
 
@@ -235,12 +215,7 @@ Qwen Code, Kimi Code, and DeepSeek are the names you are most likely to encounte
 
 All three compete aggressively on price, often charging a fraction of what OpenAI or Anthropic charge for comparable use. Each also releases open-weight versions of its models, meaning any organization can download and run them independently. All three release new versions frequently.
 
-> **[FIGURE PLACEHOLDER: Low-cost coding assistants]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Low-Cost.png`
-> **Alt text:** Qwen Code, Kimi Code, and DeepSeek as low-cost coding assistants, with a data-travel warning
-> **Purpose:** Show the price advantage and the privacy trade-off together.
-> **Image prompt:** A flat, friendly illustration split into two halves. Left half: three simple coding windows with small price tags showing a low number and a piggy bank, labeled "Low cost" and "Open weights". Right half: a laptop with a dotted arrow labeled "your code" leaving the screen, traveling across a globe to a distant server icon, with a small yellow caution sign on the path. Pastel palette, no real logos, no readable brand names. Landscape 16:9.
-<!-- ![Qwen Code, Kimi Code, and DeepSeek as low-cost coding assistants](Bonus-Chapter-Beyond-Codex-Low-Cost.png) -->
+![Qwen Code, Kimi Code, and DeepSeek as low-cost coding assistants](Bonus-Chapter-Beyond-Codex-Low-Cost.png)
 
 ## Weighing them against Codex and Claude Code
 
@@ -290,12 +265,7 @@ Codex should remain your default assistant in this book. Everything in this guid
 | The lowest possible cost, or models you can self-host | Qwen Code, Kimi Code, or DeepSeek | Aggressive pricing and open-weight availability |
 | To work on private, client, or regulated code | Codex, Claude Code, or Antigravity under a paid or business plan, or Mistral after checking its data rules | Avoid hosted tools whose data-handling rules you have not confirmed |
 
-> **[FIGURE PLACEHOLDER: Chooser flowchart]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Chooser.png`
-> **Alt text:** A simple flowchart for choosing a coding assistant
-> **Purpose:** A visual version of the matrix above for readers who prefer a decision path.
-> **Image prompt:** A clean, simple flowchart for beginners with a start box "I need a coding assistant". Four yes/no questions leading to outcomes: "Is it private or regulated code?" → "Use a paid plan with a provider whose data rules you've checked"; "Do you want the lowest cost?" → "Try Qwen Code, Kimi Code, or DeepSeek on non-private code only"; "Do you want open source or a European company?" → "Mistral Vibe"; "Hit your Codex limit?" → "Try Claude Code or Google Antigravity"; default → "Stay with Codex". Rounded boxes, pastel colors, large readable text, landscape 16:9.
-<!-- ![A simple flowchart for choosing a coding assistant](Bonus-Chapter-Beyond-Codex-Chooser.png) -->
+![A simple flowchart for choosing a coding assistant](Bonus-Chapter-Beyond-Codex-Chooser.png)
 
 ## How to trial another assistant safely
 
@@ -308,19 +278,14 @@ Use these steps whenever you try a new coding assistant, so a surprising result 
 5. **Review the diff, test, and compare.** Check what changed, run the project, and compare with what Codex produced for the same request.
 6. **Decide what to keep.** Merge the good changes. Discard the rest with a revert.
 
-> **[FIGURE PLACEHOLDER: Safe trial workflow]**
-> **File:** `Bonus-Chapter-Beyond-Codex-Safe-Trial.png`
-> **Alt text:** The six steps for trialing another coding assistant safely
-> **Purpose:** Reinforce the Book 1 safety habits in a single picture.
-> **Image prompt:** A flat, friendly horizontal process diagram with six numbered steps connected by arrows: a floppy-disk icon ("Save"), two overlapping folders ("Copy"), a padlock ("No secrets"), a single small block ("One slice"), a magnifying glass over a list of changes ("Review"), and a check mark with an undo arrow ("Keep or revert"). Pastel palette, large readable labels, landscape 16:9.
-<!-- ![The six steps for trialing another coding assistant safely](Bonus-Chapter-Beyond-Codex-Safe-Trial.png) -->
+![The six steps for trialing another coding assistant safely](Bonus-Chapter-Beyond-Codex-Safe-Trial.png)
 
 ## Other names you will meet
 
 You may also hear about other tools. They are worth recognizing, though this guide does not cover them in depth:
 
 - **GitHub Copilot** is Microsoft's coding assistant, built into VS Code and GitHub. It started as code completion and now includes agent features.
-- **Cursor** is a code editor built around AI, popular with professional developers.
+- **Grok Build** (formerly **Cursor**) is a code editor built around AI, popular with professional developers.
 - **OpenCode** is an open-source terminal tool that can connect to many different model providers.
 
 ## Comparison of popularity of coding assistants
@@ -332,7 +297,6 @@ These are reported figures, and they measure different things (weekly users, pai
 | Codex (OpenAI) | More than 4 million weekly active developers (April 2026) | Up from roughly 600,000 in January 2026 |
 | Claude Code (Anthropic) | No absolute user count published | Anthropic said usage roughly doubled between January and May 2026 |
 | GitHub Copilot (Microsoft) | About 4.7 million paid subscribers (January 2026) | Reported from Microsoft's earnings |
-| Cursor (Anysphere) | About $2 billion annualized revenue (February 2026) | Reported by news outlets, not a user count |
 | Google Antigravity | Not officially disclosed | |
 | Mistral Vibe | Not officially disclosed | |
 | Qwen Code, Kimi Code, DeepSeek | Not officially disclosed | |

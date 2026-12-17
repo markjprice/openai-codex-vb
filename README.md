@@ -81,7 +81,7 @@ My author page on Goodreads: https://www.goodreads.com/author/show/14224500.Mark
 
 # [Bonus Books](docs/bonus/README.md)
 - [Beyond Your First AI](docs/bonus/beyond/README.md)
-- [Local AI Models](docs/bonus/local-models/README.md)
+- [Local AI Models](docs/bonus/local-ai/README.md)
 
 # Interviews with me
 
